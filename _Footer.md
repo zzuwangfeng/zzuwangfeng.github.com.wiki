@@ -1,1 +1,1 @@
-![世界](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1492426889012&di=58ad2efad521f47675645de4656d5c11&imgtype=0&src=http%3A%2F%2Fimg.yanj.cn%2Feditor%2F201605%2F20160528192519_21066.jpg)
+![banner](http://7xjczk.media1.z0.glb.clouddn.com/bottom-banner.jpg)
