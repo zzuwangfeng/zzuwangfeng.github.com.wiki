@@ -13,7 +13,6 @@ Step 3. Merge the branch and fix any conflicts that come up
 ```
 git checkout dev
 git merge --no-ff jingli
-
 ```
 Step 4. Push the result of the merge to GitLab
 
