@@ -1,2 +1,2 @@
 ### [首页](https://github.com/zzuwangfeng/zzuwangfeng.github.com/wiki)
-### 其它(https://www.baidu.com)
+### [其它](https://www.baidu.com)
